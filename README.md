@@ -1,16 +1,15 @@
-## Hi there 👋
+# Marcos Vinicius Gomes
 
-<!--
-**Marcospgmes/Marcospgmes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Front-end em formação** · Belém, Pará, Brasil
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estudante de Análise e Desenvolvimento de Sistemas, com interesse em desenvolvimento web, UI/UX, inteligência artificial e automações.
+
+## Tecnologias em aprendizado
+
+HTML5 · CSS3 · JavaScript · Git · GitHub
+
+## Objetivo profissional
+
+Evoluir como desenvolvedor Full Stack e construir soluções integradas à inteligência artificial.
